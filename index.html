@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adarsh M B | Cybersecurity & IoT Specialist Portfolio. Discover projects in secure software engineering, network protocol analysis, and ethical hacking.">
+  <meta name="keywords" content="Adarsh MB, Cybersecurity, IoT, Ethical Hacking, Web Security, Python Developer, Network Security, Portfolio">
+  <meta name="author" content="Adarsh M B">
+  <meta name="theme-color" content="#030712">
+
+  <!-- OpenGraph Metadata for Professional Recruitment sharing -->
+  <meta property="og:title" content="Adarsh M B | Cybersecurity & IoT Specialist">
+  <meta property="og:description" content="Recruiter-friendly, premium cybersecurity portfolio showcasing secure software engineering, penetration testing toolkits, and IoT network implementations.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/adarsh96-cyber">
+  
+  <title>Adarsh M B | Cybersecurity & IoT Specialist</title>
+
+  <!-- External Stylesheets and Libraries -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Dynamic Cybernetic Network Background Canvas -->
+  <div id="particles-js"></div>
+
+  <!-- HUD Control Center Header -->
+  <header>
+    <nav>
+      <div class="logo" onclick="window.scrollTo(0, 0)">
+        ADARSH<span class="logo-glow">MB</span>
+        <span class="logo-tag">SOC_SECURED</span>
+      </div>
+      
+      <!-- Primary HUD Navigation Links -->
+      <ul>
+        <li><a href="#about" class="active">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- HUD Dashboard Metadata controls -->
+      <div class="hud-controls">
+        <div class="hud-stat" id="hud-clock">
+          <i class="fa-solid fa-clock"></i> SECURE TIME: 00:00:00
+        </div>
+        <div class="hud-stat d-none-mobile">
+          <span class="status-dot"></span> CONNECTION: SAFE
+        </div>
+        <button class="mute-btn" title="Toggle UI Audio feedback">
+          <i class="fa-solid fa-volume-xmark"></i>
+        </button>
+        <button class="menu-toggle" aria-label="Toggle Navigation Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <span class="hero-subtitle">SYSTEM DIAGNOSTIC: READY</span>
+      <h1 class="hero-title">Adarsh M B</h1>
+      
+      <!-- Typing Animation Widget -->
+      <div class="hero-typing-container">
+        <span>&gt; Focus:</span>
+        <span id="typing"></span>
+      </div>
+
+      <p class="hero-desc">
+        Cybersecurity & IoT Enthusiast. Engineering highly secure systems, analyzing network protocols, and developing defense-in-depth IoT solutions.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fa-solid fa-shield-halved"></i> View Projects
+        </a>
+        <a href="resume.pdf" download="Adarsh_MB_Resume.pdf" class="btn btn-secondary">
+          <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fa-solid fa-terminal"></i> Contact Me
+        </a>
+      </div>
+    </div>
+
+    <!-- Cyber Radar Sweep graphic -->
+    <div class="hero-visual">
+      <div class="cyber-radar">
+        <div class="radar-sweep"></div>
+        <div class="radar-core">
+          <i class="fa-solid fa-shield-cat"></i>
+        </div>
+        <span class="radar-telemetry t-1">PING: 24ms</span>
+        <span class="radar-telemetry t-2">PORT: 443</span>
+        <span class="radar-telemetry t-3">SYS_INTEGRITY: 99.8%</span>
+        <span class="radar-telemetry t-4">IPS: ENABLED</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="section-header">
+      <span class="section-tag">Biometric Records</span>
+      <h2 class="section-title">About Me</h2>
+    </div>
+
+    <div class="about-grid">
+      <!-- Profile Dossier Card -->
+      <div class="card-glass profile-dossier-card">
+        <div style="border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+          <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--neon-blue); letter-spacing: 2px;">SEC_ACCESS_LEVEL: 04</span>
+          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--neon-green); border: 1px solid rgba(0, 255, 102, 0.3); padding: 1px 6px; border-radius: 4px; background: rgba(0, 255, 102, 0.05);"><i class="fa-solid fa-circle-check"></i> CLEARED</span>
+        </div>
+        
+        <h3 style="font-family: var(--font-title); font-size: 1.5rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px; color: var(--neon-blue);">
+          <i class="fa-solid fa-user-shield"></i> Security Profile
+        </h3>
+        
+        <div style="display: flex; flex-direction: column; gap: 1.25rem; font-size: 0.95rem; line-height: 1.7; color: var(--text-bright);">
+          <p>
+            I am a <strong class="highlight-text">Computer Science Engineering student</strong> specializing in <strong style="color: var(--neon-purple); text-shadow: 0 0 5px var(--neon-purple-glow);">IoT and Cybersecurity</strong>.
+          </p>
+          <p>
+            Passionate about ethical hacking, network security, secure software development, and AI-powered security solutions. Focused on crafting resilient architectures that secure the intersection of digital networks and physical hardware interfaces.
+          </p>
+        </div>
+
+        <div style="margin-top: 2rem; border-top: 1px dashed rgba(0, 240, 255, 0.15); padding-top: 1.5rem;">
+          <h4 style="font-family: var(--font-title); font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1rem;">Primary Objectives</h4>
+          <div class="specs-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div class="spec-item"><i class="fa-solid fa-code-branch"></i> Secure Software</div>
+            <div class="spec-item"><i class="fa-solid fa-satellite-dish"></i> Network Analysis</div>
+            <div class="spec-item"><i class="fa-solid fa-microchip"></i> IoT Safeguards</div>
+            <div class="spec-item"><i class="fa-solid fa-brain"></i> AI Defense Feeds</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- High Tech System Status info widget -->
+      <div class="card-glass system-status-card">
+        <div>
+          <h3 style="font-family: var(--font-title); font-size: 1.25rem; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px; color: var(--neon-blue);">
+            <i class="fa-solid fa-heart-pulse"></i> Operational Status
+          </h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.7;">
+            Currently a Computer Science Engineering student specializing in Internet of Things (IoT) and Cybersecurity. Extremely passionate about building secure software architectures, performing threat analysis, and implementing AI-driven intelligence feeds.
+          </p>
+        </div>
+
+        <div class="status-grid">
+          <div class="status-item">
+            <span class="status-label">SYS_LEVEL</span>
+            <span class="status-val highlight-text">UNDERGRADUATE_ENGINEER</span>
+          </div>
+          <div class="status-item">
+            <span class="status-label">FIREWALL_INTEGRITY</span>
+            <span class="status-val val-secure">SECURE (100%)</span>
+          </div>
+          <div class="status-item">
+            <span class="status-label">TARGET_DOMAIN</span>
+            <span class="status-val" style="color: var(--neon-purple);">IOT & WEB_APP_SEC</span>
+          </div>
+        </div>
+
+        <!-- Live mock threat ticker -->
+        <div class="intel-ticker">
+          <div class="ticker-content">
+            <div class="ticker-line">[SEC-INTELLIGENCE] SHIELDING ENDPOINT FORWARDERS... OK</div>
+            <div class="ticker-line">[LOG] PORT SCRAPING COMPLETED BY SECURE WIDGET</div>
+            <div class="ticker-line">[ALERT] BRUTE-FORCE LOCKOUT TRIGGERED AT: SEC-LOGS</div>
+            <div class="ticker-line">[INFO] AES-256 HASH VERIFICATION DEPLOYED AT: OTP-SYS</div>
+            <div class="ticker-line">[SEC-INTELLIGENCE] THREAT INTEL STATUS REPORT: STABLE</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills Section -->
+  <section id="skills">
+    <div class="section-header">
+      <span class="section-tag">Tested Toolkits</span>
+      <h2 class="section-title">Technical Capabilities</h2>
+    </div>
+
+    <!-- Skills display as glowing glass interactive cards -->
+    <div class="skills-grid">
+      
+     <!-- Programming -->
+<div class="skill-card">
+  <i class="fa-solid fa-code skill-icon"></i>
+  <span class="skill-name">Programming</span>
+  <div class="skill-bar">
+    <div class="skill-progress" data-percent="90"></div>
+  </div>
+  <small>Python, C, C++, JavaScript</small>
+</div>
+
+<!-- Cybersecurity -->
+<div class="skill-card">
+  <i class="fa-solid fa-shield-halved skill-icon"></i>
+  <span class="skill-name">Cybersecurity</span>
+  <div class="skill-bar">
+    <div class="skill-progress" data-percent="90"></div>
+  </div>
+  <small>Ethical Hacking, Network Security, VAPT, OWASP Top 10, Threat Detection</small>
+</div>
+
+<!-- Security Tools -->
+<div class="skill-card">
+  <i class="fa-solid fa-toolbox skill-icon"></i>
+  <span class="skill-name">Security Tools</span>
+  <div class="skill-bar">
+    <div class="skill-progress" data-percent="85"></div>
+  </div>
+  <small>Kali Linux, Wireshark, Nmap, Burp Suite</small>
+</div>
+
+<!-- Networking -->
+<div class="skill-card">
+  <i class="fa-solid fa-network-wired skill-icon"></i>
+  <span class="skill-name">Networking</span>
+  <div class="skill-bar">
+    <div class="skill-progress" data-percent="85"></div>
+  </div>
+  <small>TCP/IP, Wi-Fi Security, Vulnerability Scanning</small>
+</div>
+
+<!-- IoT & Hardware -->
+<div class="skill-card">
+  <i class="fa-solid fa-microchip skill-icon"></i>
+  <span class="skill-name">IoT & Hardware</span>
+  <div class="skill-bar">
+    <div class="skill-progress" data-percent="85"></div>
+  </div>
+  <small>ESP32, RFID Integration, Embedded Systems</small>
+</div>
+
+<!-- Cloud & Security -->
+<div class="skill-card">
+  <i class="fa-solid fa-cloud skill-icon"></i>
+  <span class="skill-name">Cloud & Security</span>
+  <div class="skill-bar">
+    <div class="skill-progress" data-percent="80"></div>
+  </div>
+  <small>Cloud Security Fundamentals, Secure Application Development</small>
+</div>
+
+<!-- Additional Concepts -->
+<div class="skill-card">
+  <i class="fa-solid fa-user-shield skill-icon"></i>
+  <span class="skill-name">Additional Concepts</span>
+  <div class="skill-bar">
+    <div class="skill-progress" data-percent="80"></div>
+  </div>
+  <small>SOC Operations, Incident Response, Linux Administration</small>
+</div>
+
+    </div>
+  </section>
+
+  <section id="projects">
+  <div class="section-header">
+    <span class="section-tag">Security Operations</span>
+    <h2 class="section-title">Projects</h2>
+  </div>
+
+  <!-- OTP SHIELD -->
+
+  <div class="project-dashboard">
+    <div class="project-db-header">
+      <div class="db-title-area">
+        <div class="db-indicator"></div>
+        <h3>🔐 OPERATION: OTP SHIELD</h3>
+      </div>
+    </div>
+
+```
+<div class="project-tags">
+  <span class="p-tag">Python</span>
+  <span class="p-tag">Flask</span>
+  <span class="p-tag">SQLite</span>
+  <span class="p-tag">SHA-256</span>
+</div>
+
+<p class="project-description">
+  Abuse-resistant OTP Authentication System featuring secure OTP generation, SHA-256 hashing, brute-force protection, rate limiting, OTP expiry management and secure verification workflows.
+</p>
+```
+
+  </div>
+
+  <!-- BIO ATTEND -->
+
+  <div class="project-dashboard">
+    <div class="project-db-header">
+      <div class="db-title-area">
+        <div class="db-indicator"></div>
+        <h3>🛡 OPERATION: BIO-ATTEND</h3>
+      </div>
+    </div>
+
+```
+<div class="project-tags">
+  <span class="p-tag">Android</span>
+  <span class="p-tag">Firebase</span>
+  <span class="p-tag">Kotlin</span>
+  <span class="p-tag">Identity Verification</span>
+</div>
+
+<p class="project-description">
+  Secure Android-based attendance and identity verification platform utilizing cloud authentication, biometric verification concepts and centralized attendance management.
+</p>
+```
+
+  </div>
+
+  <!-- DATA SHIELD -->
+
+  <div class="project-dashboard">
+    <div class="project-db-header">
+      <div class="db-title-area">
+        <div class="db-indicator"></div>
+        <h3>⚡ OPERATION: DATA SHIELD</h3>
+      </div>
+    </div>
+
+```
+<div class="project-tags">
+  <span class="p-tag">AI Security</span>
+  <span class="p-tag">Python</span>
+  <span class="p-tag">Threat Detection</span>
+  <span class="p-tag">Privacy Protection</span>
+</div>
+
+<p class="project-description">
+  AI-powered Sensitive Data Leakage Detection Framework designed to identify privacy risks, detect exposed sensitive information and strengthen data protection mechanisms.
+</p>
+```
+
+  </div>
+
+  <!-- SMART DINING -->
+
+  <div class="project-dashboard">
+    <div class="project-db-header">
+      <div class="db-title-area">
+        <div class="db-indicator"></div>
+        <h3>📡 OPERATION: SMART DINING</h3>
+      </div>
+    </div>
+
+```
+<div class="project-tags">
+  <span class="p-tag">ESP32</span>
+  <span class="p-tag">IoT</span>
+  <span class="p-tag">Web Interface</span>
+  <span class="p-tag">Automation</span>
+</div>
+
+<p class="project-description">
+  ESP32-based Smart Restaurant Ordering and Management System featuring interactive menu navigation, real-time order handling and digital customer engagement.
+</p>
+```
+
+  </div>
+
+  <!-- NETWORK RECON -->
+
+  <div class="project-dashboard">
+    <div class="project-db-header">
+      <div class="db-title-area">
+        <div class="db-indicator"></div>
+        <h3>🎯 OPERATION: NETWORK RECON</h3>
+      </div>
+    </div>
+
+```
+<div class="project-tags">
+  <span class="p-tag">Nmap</span>
+  <span class="p-tag">Wireshark</span>
+  <span class="p-tag">VAPT</span>
+  <span class="p-tag">Network Security</span>
+</div>
+
+<p class="project-description">
+  Advanced Network Vulnerability Assessment and Threat Analysis Tool for reconnaissance, vulnerability identification, traffic inspection and security assessment.
+</p>
+```
+
+  </div>
+
+</section>
+
+
+  <!-- Certifications Section -->
+  <section id="certifications">
+    <div class="section-header">
+      <span class="section-tag">Verified Credentials</span>
+      <h2 class="section-title">Professional Certifications</h2>
+    </div>
+
+    <div class="certs-grid">
+      
+      <!-- Oracle Cert -->
+      <div class="cert-card">
+        <i class="fa-solid fa-brain cert-badge-icon"></i>
+        <div class="cert-info">
+          <h3 class="cert-title">Oracle Generative AI Certified Professional</h3>
+          <span class="cert-issuer">Oracle University</span>
+          <div class="cert-meta">
+            <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Verified Badge</span>
+            <span>2024</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- GenAI Cybersecurity Cert -->
+      <div class="cert-card">
+        <i class="fa-solid fa-shield-halved cert-badge-icon"></i>
+        <div class="cert-info">
+          <h3 class="cert-title">GenAI for Cybersecurity Analysts</h3>
+          <span class="cert-issuer">Industry Academy Standard</span>
+          <div class="cert-meta">
+            <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Verified Badge</span>
+            <span>2025</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Google CyberSecurity Cert -->
+      <div class="cert-card">
+        <i class="fa-solid fa-shield-halved cert-badge-icon"></i>
+        <div class="cert-info">
+          <h3 class="cert-title">Google CyberSecurity </h3>
+          <span class="cert-issuer">Google</span>
+          <div class="cert-meta">
+            <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Verified Badge</span>
+            <span>2026</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- IEEE Cert -->
+      <div class="cert-card">
+        <i class="fa-solid fa-wifi cert-badge-icon"></i>
+        <div class="cert-info">
+          <h3 class="cert-title">Mobile Devices and Wi-Fi Security Standard</h3>
+          <span class="cert-issuer">IEEE Certification Committee</span>
+          <div class="cert-meta">
+            <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Verified Badge</span>
+            <span>2024</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tata Cert -->
+      <div class="cert-card">
+        <i class="fa-solid fa-user-lock cert-badge-icon"></i>
+        <div class="cert-info">
+          <h3 class="cert-title">Tata Cybersecurity Analyst</h3>
+          <span class="cert-issuer">Tata Services Academy</span>
+          <div class="cert-meta">
+            <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Verified Badge</span>
+            <span>2023</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Deloitte Cert -->
+      <div class="cert-card">
+        <i class="fa-solid fa-building-shield cert-badge-icon"></i>
+        <div class="cert-info">
+          <h3 class="cert-title">Deloitte Australia Cybersecurity Engineering</h3>
+          <span class="cert-issuer">Deloitte Australia</span>
+          <div class="cert-meta">
+            <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Verified Badge</span>
+            <span>2023</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Secure Communication Section -->
+  <section id="contact">
+    <div class="section-header">
+      <span class="section-tag">Secure Communication</span>
+      <h2 class="section-title">Contact</h2>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Contact Info left side -->
+      <div class="contact-info-side">
+        <div class="contact-info-panel">
+          
+          <div class="contact-method">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-details">
+              <h4>Email Payload</h4>
+              <a href="mailto:adarshmb9611@gmail.com">adarshmb9611@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+            <div class="contact-details">
+              <h4>Secure Repo Node</h4>
+              <a href="https://github.com/adarsh96-cyber" target="_blank">github.com/adarsh96-cyber</a>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-icon"><i class="fa-brands fa-linkedin"></i></div>
+            <div class="contact-details">
+              <h4>Professional Channel</h4>
+              <a href="https://www.linkedin.com/in/adarsh-mb-0b60b3307/" target="_blank">linkedin.com/in/adarsh-mb-0b60b3307/</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Secure badge widget -->
+        <div class="contact-secure-badge">
+          <i class="fa-solid fa-circle-nodes secure-badge-icon"></i>
+          <div class="secure-badge-text">
+            <h5>Endpoint Handshake Secured</h5>
+            <p>SSL Cryptographic Transit Enforced</p>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- HUD Footer Center -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">
+        ADARSH<span>MB</span>
+      </div>
+      <div class="footer-socials">
+        <a href="https://github.com/adarsh96-cyber" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/adarsh-mb-0b60b3307/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:adarshmb9611@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+      <div class="footer-meta">
+        SEC-OPS PLATFORM V2.8.5 // ENGINEERED WITH <span class="footer-heart"><i class="fa-solid fa-heart"></i></span> BY ADARSH M B © 2026. ALL METRICS RESOLVED.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Page Logic Controller Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
