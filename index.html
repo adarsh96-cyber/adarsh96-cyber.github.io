@@ -3,56 +3,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Adarsh M B | Cybersecurity & IoT Specialist Portfolio. Discover projects in secure software engineering, network protocol analysis, and ethical hacking.">
-  <meta name="keywords" content="Adarsh MB, Cybersecurity, IoT, Ethical Hacking, Web Security, Python Developer, Network Security, Portfolio">
+  <meta name="description" content="Adarsh M B | AI | Cybersecurity | IoT Engineer Portfolio. World-class cybersecurity SOC command center dashboard showing active operations, 3D threat vectors, and systems integrity.">
+  <meta name="keywords" content="Adarsh MB, Cybersecurity, IoT, Artificial Intelligence, Ethical Hacking, Web Security, Python Developer, Network Security, Portfolio, SOC Dashboard, 3D WebGL Globe">
   <meta name="author" content="Adarsh M B">
-  <meta name="theme-color" content="#030712">
+  <meta name="theme-color" content="#020617">
 
-  <!-- OpenGraph Metadata for Professional Recruitment sharing -->
-  <meta property="og:title" content="Adarsh M B | Cybersecurity & IoT Specialist">
-  <meta property="og:description" content="Recruiter-friendly, premium cybersecurity portfolio showcasing secure software engineering, penetration testing toolkits, and IoT network implementations.">
+  <!-- OpenGraph Metadata -->
+  <meta property="og:title" content="Adarsh M B | Cybersecurity Command Center | AI & IoT Engineer">
+  <meta property="og:description" content="World-class personal SOC workstation featuring 3D threat maps, terminal widgets, machine learning pipeline diagrams, and certifications telemetry.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://github.com/adarsh96-cyber">
   
-  <title>Adarsh M B | Cybersecurity & IoT Specialist</title>
+  <title>Adarsh M B | Cybersecurity SOC Command Center Portfolio</title>
 
-  <!-- External Stylesheets and Libraries -->
+  <!-- External Stylesheets -->
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
-  <!-- Dynamic Cybernetic Network Background Canvas -->
-  <div id="particles-js"></div>
+  <!-- Dynamic Cyber Network Background Canvas -->
+  <canvas id="cyber-canvas" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -2; pointer-events: none;"></canvas>
 
-  <!-- HUD Control Center Header -->
+  <!-- Custom HUD Cursor Elements -->
+  <div id="custom-cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Sleek HUD Navbar -->
   <header>
     <nav>
-      <div class="logo" onclick="window.scrollTo(0, 0)">
+      <a href="#" class="logo">
         ADARSH<span class="logo-glow">MB</span>
-        <span class="logo-tag">SOC_SECURED</span>
-      </div>
+        <span class="logo-tag">COMMAND-OPS</span>
+      </a>
       
-      <!-- Primary HUD Navigation Links -->
+      <!-- Primary Navigation Links -->
       <ul>
         <li><a href="#about" class="active">About</a></li>
+        <li><a href="#mission-control">Mission Control</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#achievements">Achievements</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#projects">Operations</a></li>
+        <li><a href="#certifications">Credentials</a></li>
+        <li><a href="#threat-feed">Threat Intel</a></li>
       </ul>
 
-      <!-- HUD Dashboard Metadata controls -->
+      <!-- HUD Controls -->
       <div class="hud-controls">
-        <div class="hud-stat" id="hud-clock">
-          <i class="fa-solid fa-clock"></i> SECURE TIME: 00:00:00
+        <div class="hud-status-chip">
+          <span class="status-dot"></span> SECURE TIME: <span id="nav-clock">00:00:00</span>
         </div>
-        <div class="hud-stat d-none-mobile">
-          <span class="status-dot"></span> CONNECTION: SAFE
-        </div>
-        <button class="mute-btn" title="Toggle UI Audio feedback">
-          <i class="fa-solid fa-volume-xmark"></i>
-        </button>
         <button class="menu-toggle" aria-label="Toggle Navigation Menu">
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -60,542 +60,1100 @@
     </nav>
   </header>
 
-  <!-- Main Hero Section -->
-  <section id="hero" class="hero">
-    <div class="hero-content">
-      <span class="hero-subtitle">SYSTEM DIAGNOSTIC: READY</span>
-      <h1 class="hero-title">Adarsh M B</h1>
+  <!-- Main Workstation Layout Container -->
+  <main>
+    
+    <!-- Hero / Workstation Terminal Section -->
+    <section class="hero" id="hero">
       
-      <!-- Typing Animation Widget -->
-      <div class="hero-typing-container">
-        <span>&gt; Focus:</span>
-        <span id="typing"></span>
-      </div>
-
-      <p class="hero-desc">
-        Cybersecurity & IoT Enthusiast. Engineering highly secure systems, analyzing network protocols, and developing defense-in-depth IoT solutions.
-      </p>
-
-      <div class="hero-buttons">
-        <a href="#projects" class="btn btn-primary">
-          <i class="fa-solid fa-shield-halved"></i> View Projects
-        </a>
-        <a href="resume.pdf" download="Adarsh_MB_Resume.pdf" class="btn btn-secondary">
-          <i class="fa-solid fa-file-arrow-down"></i> Download Resume
-        </a>
-        <a href="#contact" class="btn btn-outline">
-          <i class="fa-solid fa-terminal"></i> Contact Me
-        </a>
-      </div>
-    </div>
-
-    <!-- Cyber Radar Sweep graphic -->
-    <div class="hero-visual">
-      <div class="cyber-radar">
-        <div class="radar-sweep"></div>
-        <div class="radar-core">
-          <i class="fa-solid fa-shield-cat"></i>
+      <!-- Floating Holographic Indicators Panel -->
+      <div class="holo-indicators-container">
+        <div class="holo-card" id="holo-cpu">
+          <div class="holo-glow"></div>
+          <span class="holo-title"><i class="fa-solid fa-microchip"></i> CPU_USAGE</span>
+          <span class="holo-value" id="val-cpu">-- %</span>
         </div>
-        <span class="radar-telemetry t-1">PING: 24ms</span>
-        <span class="radar-telemetry t-2">PORT: 443</span>
-        <span class="radar-telemetry t-3">SYS_INTEGRITY: 99.8%</span>
-        <span class="radar-telemetry t-4">IPS: ENABLED</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about">
-    <div class="section-header">
-      <span class="section-tag">Biometric Records</span>
-      <h2 class="section-title">About Me</h2>
-    </div>
-
-    <div class="about-grid">
-      <!-- Profile Dossier Card -->
-      <div class="card-glass profile-dossier-card">
-        <div style="border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
-          <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--neon-blue); letter-spacing: 2px;">SEC_ACCESS_LEVEL: 04</span>
-          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--neon-green); border: 1px solid rgba(0, 255, 102, 0.3); padding: 1px 6px; border-radius: 4px; background: rgba(0, 255, 102, 0.05);"><i class="fa-solid fa-circle-check"></i> CLEARED</span>
+        <div class="holo-card" id="holo-net">
+          <div class="holo-glow"></div>
+          <span class="holo-title"><i class="fa-solid fa-network-wired"></i> NET_LATENCY</span>
+          <span class="holo-value">ONLINE // 24ms</span>
         </div>
+        <div class="holo-card" id="holo-threats">
+          <div class="holo-glow"></div>
+          <span class="holo-title"><i class="fa-solid fa-circle-exclamation"></i> THREAT_ALERTS</span>
+          <span class="holo-value" id="val-threats">342,105</span>
+        </div>
+        <div class="holo-card" id="holo-integrity">
+          <div class="holo-glow"></div>
+          <span class="holo-title"><i class="fa-solid fa-shield-halved"></i> SEC_INTEGRITY</span>
+          <span class="holo-value text-green">100% SECURE</span>
+        </div>
+        <div class="holo-card" id="holo-project">
+          <div class="holo-glow"></div>
+          <span class="holo-title"><i class="fa-solid fa-code"></i> ACTIVE_OP</span>
+          <span class="holo-value text-cyan">TOUCHFLOW</span>
+        </div>
+      </div>
+
+      <div class="hero-dashboard-grid">
         
-        <h3 style="font-family: var(--font-title); font-size: 1.5rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px; color: var(--neon-blue);">
-          <i class="fa-solid fa-user-shield"></i> Security Profile
-        </h3>
-        
-        <div style="display: flex; flex-direction: column; gap: 1.25rem; font-size: 0.95rem; line-height: 1.7; color: var(--text-bright);">
-          <p>
-            I am a <strong class="highlight-text">Computer Science Engineering student</strong> specializing in <strong style="color: var(--neon-purple); text-shadow: 0 0 5px var(--neon-purple-glow);">IoT and Cybersecurity</strong>.
+        <!-- Left Panel: Profile Endpoint Console -->
+        <div class="hud-card profile-console">
+          <div class="card-label">// ENDPOINT PROFILE VERIFICATION</div>
+          <div class="hero-tag">
+            <i class="fa-solid fa-shield-halved"></i> ENDPOINT VERIFIED
+          </div>
+          <h1 class="hero-title scramble-title" data-text="Adarsh M B">Adarsh M B</h1>
+          <p class="hero-subtitle">AI | Cybersecurity | IoT Engineer</p>
+          <p class="hero-tagline">
+            Building Intelligent Systems, Secure Applications, and Next-Generation Connected Technologies. Focused on active vulnerability audits, artificial intelligence logic, and embedded node defenses.
           </p>
-          <p>
-            Passionate about ethical hacking, network security, secure software development, and AI-powered security solutions. Focused on crafting resilient architectures that secure the intersection of digital networks and physical hardware interfaces.
-          </p>
-        </div>
 
-        <div style="margin-top: 2rem; border-top: 1px dashed rgba(0, 240, 255, 0.15); padding-top: 1.5rem;">
-          <h4 style="font-family: var(--font-title); font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1rem;">Primary Objectives</h4>
-          <div class="specs-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
-            <div class="spec-item"><i class="fa-solid fa-code-branch"></i> Secure Software</div>
-            <div class="spec-item"><i class="fa-solid fa-satellite-dish"></i> Network Analysis</div>
-            <div class="spec-item"><i class="fa-solid fa-microchip"></i> IoT Safeguards</div>
-            <div class="spec-item"><i class="fa-solid fa-brain"></i> AI Defense Feeds</div>
+          <!-- Highlighted Contact Information -->
+          <div class="profile-meta-details">
+            <div class="meta-row">
+              <i class="fa-solid fa-envelope text-cyan"></i> 
+              <span class="meta-label">EMAIL:</span> 
+              <a href="mailto:adarshmb9611@gmail.com" class="meta-val highlight-text email-link">adarshmb9611@gmail.com</a>
+            </div>
+            <div class="meta-row">
+              <i class="fa-solid fa-location-dot text-cyan"></i> 
+              <span class="meta-label">LOCATION:</span> 
+              <span class="meta-val highlight-text">Bangalore / Mysore, IN</span>
+            </div>
           </div>
-        </div>
-      </div>
-
-      <!-- High Tech System Status info widget -->
-      <div class="card-glass system-status-card">
-        <div>
-          <h3 style="font-family: var(--font-title); font-size: 1.25rem; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px; color: var(--neon-blue);">
-            <i class="fa-solid fa-heart-pulse"></i> Operational Status
-          </h3>
-          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.7;">
-            Currently a Computer Science Engineering student specializing in Internet of Things (IoT) and Cybersecurity. Extremely passionate about building secure software architectures, performing threat analysis, and implementing AI-driven intelligence feeds.
-          </p>
-        </div>
-
-        <div class="status-grid">
-          <div class="status-item">
-            <span class="status-label">SYS_LEVEL</span>
-            <span class="status-val highlight-text">UNDERGRADUATE_ENGINEER</span>
-          </div>
-          <div class="status-item">
-            <span class="status-label">FIREWALL_INTEGRITY</span>
-            <span class="status-val val-secure">SECURE (100%)</span>
-          </div>
-          <div class="status-item">
-            <span class="status-label">TARGET_DOMAIN</span>
-            <span class="status-val" style="color: var(--neon-purple);">IOT & WEB_APP_SEC</span>
-          </div>
-        </div>
-
-        <!-- Live mock threat ticker -->
-        <div class="intel-ticker">
-          <div class="ticker-content">
-            <div class="ticker-line">[SEC-INTELLIGENCE] SHIELDING ENDPOINT FORWARDERS... OK</div>
-            <div class="ticker-line">[LOG] PORT SCRAPING COMPLETED BY SECURE WIDGET</div>
-            <div class="ticker-line">[ALERT] BRUTE-FORCE LOCKOUT TRIGGERED AT: SEC-LOGS</div>
-            <div class="ticker-line">[INFO] AES-256 HASH VERIFICATION DEPLOYED AT: OTP-SYS</div>
-            <div class="ticker-line">[SEC-INTELLIGENCE] THREAT INTEL STATUS REPORT: STABLE</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Technical Skills Section -->
-  <section id="skills">
-    <div class="section-header">
-      <span class="section-tag">Tested Toolkits</span>
-      <h2 class="section-title">Technical Capabilities</h2>
-    </div>
-
-    <!-- Skills display as glowing glass interactive cards -->
-    <div class="skills-grid">
-      
-     <!-- Programming -->
-<div class="skill-card">
-  <i class="fa-solid fa-code skill-icon"></i>
-  <span class="skill-name">Programming</span>
-  <div class="skill-bar">
-    <div class="skill-progress" data-percent="90"></div>
-  </div>
-  <small>Python, C, C++, JavaScript</small>
-</div>
-
-<!-- Cybersecurity -->
-<div class="skill-card">
-  <i class="fa-solid fa-shield-halved skill-icon"></i>
-  <span class="skill-name">Cybersecurity</span>
-  <div class="skill-bar">
-    <div class="skill-progress" data-percent="90"></div>
-  </div>
-  <small>Ethical Hacking, Network Security, VAPT, OWASP Top 10, Threat Detection</small>
-</div>
-
-<!-- Security Tools -->
-<div class="skill-card">
-  <i class="fa-solid fa-toolbox skill-icon"></i>
-  <span class="skill-name">Security Tools</span>
-  <div class="skill-bar">
-    <div class="skill-progress" data-percent="85"></div>
-  </div>
-  <small>Kali Linux, Wireshark, Nmap, Burp Suite</small>
-</div>
-
-<!-- Networking -->
-<div class="skill-card">
-  <i class="fa-solid fa-network-wired skill-icon"></i>
-  <span class="skill-name">Networking</span>
-  <div class="skill-bar">
-    <div class="skill-progress" data-percent="85"></div>
-  </div>
-  <small>TCP/IP, Wi-Fi Security, Vulnerability Scanning</small>
-</div>
-
-<!-- IoT & Hardware -->
-<div class="skill-card">
-  <i class="fa-solid fa-microchip skill-icon"></i>
-  <span class="skill-name">IoT & Hardware</span>
-  <div class="skill-bar">
-    <div class="skill-progress" data-percent="85"></div>
-  </div>
-  <small>ESP32, RFID Integration, Embedded Systems</small>
-</div>
-
-<!-- Cloud & Security -->
-<div class="skill-card">
-  <i class="fa-solid fa-cloud skill-icon"></i>
-  <span class="skill-name">Cloud & Security</span>
-  <div class="skill-bar">
-    <div class="skill-progress" data-percent="80"></div>
-  </div>
-  <small>Cloud Security Fundamentals, Secure Application Development</small>
-</div>
-
-<!-- Additional Concepts -->
-<div class="skill-card">
-  <i class="fa-solid fa-user-shield skill-icon"></i>
-  <span class="skill-name">Additional Concepts</span>
-  <div class="skill-bar">
-    <div class="skill-progress" data-percent="80"></div>
-  </div>
-  <small>SOC Operations, Incident Response, Linux Administration</small>
-</div>
-
-    </div>
-  </section>
-
-  <section id="projects">
-  <div class="section-header">
-    <span class="section-tag">Security Operations</span>
-    <h2 class="section-title">Projects</h2>
-  </div>
-
-  <!-- OTP SHIELD -->
-
-  <div class="project-dashboard">
-    <div class="project-db-header">
-      <div class="db-title-area">
-        <div class="db-indicator"></div>
-        <h3>🔐 OPERATION: OTP SHIELD</h3>
-      </div>
-    </div>
-
-```
-<div class="project-tags">
-  <span class="p-tag">Python</span>
-  <span class="p-tag">Flask</span>
-  <span class="p-tag">SQLite</span>
-  <span class="p-tag">SHA-256</span>
-</div>
-
-<p class="project-description">
-  Abuse-resistant OTP Authentication System featuring secure OTP generation, SHA-256 hashing, brute-force protection, rate limiting, OTP expiry management and secure verification workflows.
-</p>
-```
-
-  </div>
-
-  <!-- BIO ATTEND -->
-
-  <div class="project-dashboard">
-    <div class="project-db-header">
-      <div class="db-title-area">
-        <div class="db-indicator"></div>
-        <h3>🛡 OPERATION: BIO-ATTEND</h3>
-      </div>
-    </div>
-
-```
-<div class="project-tags">
-  <span class="p-tag">Android</span>
-  <span class="p-tag">Firebase</span>
-  <span class="p-tag">Kotlin</span>
-  <span class="p-tag">Identity Verification</span>
-</div>
-
-<p class="project-description">
-  Secure Android-based attendance and identity verification platform utilizing cloud authentication, biometric verification concepts and centralized attendance management.
-</p>
-```
-
-  </div>
-
-  <!-- DATA SHIELD -->
-
-  <div class="project-dashboard">
-    <div class="project-db-header">
-      <div class="db-title-area">
-        <div class="db-indicator"></div>
-        <h3>⚡ OPERATION: DATA SHIELD</h3>
-      </div>
-    </div>
-
-```
-<div class="project-tags">
-  <span class="p-tag">AI Security</span>
-  <span class="p-tag">Python</span>
-  <span class="p-tag">Threat Detection</span>
-  <span class="p-tag">Privacy Protection</span>
-</div>
-
-<p class="project-description">
-  AI-powered Sensitive Data Leakage Detection Framework designed to identify privacy risks, detect exposed sensitive information and strengthen data protection mechanisms.
-</p>
-```
-
-  </div>
-
-  <!-- SMART DINING -->
-
-  <div class="project-dashboard">
-    <div class="project-db-header">
-      <div class="db-title-area">
-        <div class="db-indicator"></div>
-        <h3>📡 OPERATION: SMART DINING</h3>
-      </div>
-    </div>
-
-```
-<div class="project-tags">
-  <span class="p-tag">ESP32</span>
-  <span class="p-tag">IoT</span>
-  <span class="p-tag">Web Interface</span>
-  <span class="p-tag">Automation</span>
-</div>
-
-<p class="project-description">
-  ESP32-based Smart Restaurant Ordering and Management System featuring interactive menu navigation, real-time order handling and digital customer engagement.
-</p>
-```
-
-  </div>
-
-  <!-- NETWORK RECON -->
-
-  <div class="project-dashboard">
-    <div class="project-db-header">
-      <div class="db-title-area">
-        <div class="db-indicator"></div>
-        <h3>🎯 OPERATION: NETWORK RECON</h3>
-      </div>
-    </div>
-
-```
-<div class="project-tags">
-  <span class="p-tag">Nmap</span>
-  <span class="p-tag">Wireshark</span>
-  <span class="p-tag">VAPT</span>
-  <span class="p-tag">Network Security</span>
-</div>
-
-<p class="project-description">
-  Advanced Network Vulnerability Assessment and Threat Analysis Tool for reconnaissance, vulnerability identification, traffic inspection and security assessment.
-</p>
-```
-
-  </div>
-  
-  <!-- TOUCHFLOW -->
-
-<div class="project-dashboard">
-  <div class="project-db-header">
-    <div class="db-title-area">
-      <div class="db-indicator"></div>
-      <h3>
-        <a href="https://github.com/adarsh96-cyber/TouchFlow"
-           target="_blank"
-           style="color: inherit; text-decoration: none;">
-           🤖 OPERATION: TOUCHFLOW
-        </a>
-      </h3>
-    </div>
-  </div>
-
-  <div class="project-tags">
-    <span class="p-tag">Python</span>
-    <span class="p-tag">OpenCV</span>
-    <span class="p-tag">MediaPipe</span>
-    <span class="p-tag">Machine Learning</span>
-    <span class="p-tag">KNN</span>
-    <span class="p-tag">IoT</span>
-    <span class="p-tag">Raspberry Pi Pico</span>
-  </div>
-
-  <p class="project-description">
-    AI-powered touchless human-device interaction system using computer vision and machine learning. The system captures hand landmarks using MediaPipe, classifies gestures with KNN, and controls connected hardware in real time through serial communication.
-  </p>
-
-  <div class="project-links">
-    <a href="https://github.com/adarsh96-cyber/TouchFlow"
-       target="_blank"
-       class="btn btn-primary">
-       <i class="fa-brands fa-github"></i> View Project
-    </a>
-  </div>
-</div>
-
-</section>
-
-
-  <!-- Certifications Section -->
-  <section id="certifications">
-    <div class="section-header">
-      <span class="section-tag">Verified Credentials</span>
-      <h2 class="section-title">Professional Certifications</h2>
-    </div>
-
-    <div class="certs-grid">
-      
-      <!-- Oracle Cert -->
-      <div class="cert-card">
-        <i class="fa-solid fa-brain cert-badge-icon"></i>
-        <div class="cert-info">
-          <h3 class="cert-title">Oracle Generative AI Certified Professional</h3>
-          <span class="cert-issuer">Oracle University</span>
-          <div class="cert-meta">
-            <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Verified Badge</span>
-            <span>2024</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- GenAI Cybersecurity Cert -->
-      <div class="cert-card">
-        <i class="fa-solid fa-shield-halved cert-badge-icon"></i>
-        <div class="cert-info">
-          <h3 class="cert-title">GenAI for Cybersecurity Analysts</h3>
-          <span class="cert-issuer">Industry Academy Standard</span>
-          <div class="cert-meta">
-            <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Verified Badge</span>
-            <span>2025</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Google CyberSecurity Cert -->
-      <div class="cert-card">
-        <i class="fa-solid fa-shield-halved cert-badge-icon"></i>
-        <div class="cert-info">
-          <h3 class="cert-title">Google CyberSecurity </h3>
-          <span class="cert-issuer">Google</span>
-          <div class="cert-meta">
-            <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Verified Badge</span>
-            <span>2026</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- IEEE Cert -->
-      <div class="cert-card">
-        <i class="fa-solid fa-wifi cert-badge-icon"></i>
-        <div class="cert-info">
-          <h3 class="cert-title">Mobile Devices and Wi-Fi Security Standard</h3>
-          <span class="cert-issuer">IEEE Certification Committee</span>
-          <div class="cert-meta">
-            <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Verified Badge</span>
-            <span>2024</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Tata Cert -->
-      <div class="cert-card">
-        <i class="fa-solid fa-user-lock cert-badge-icon"></i>
-        <div class="cert-info">
-          <h3 class="cert-title">Tata Cybersecurity Analyst</h3>
-          <span class="cert-issuer">Tata Services Academy</span>
-          <div class="cert-meta">
-            <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Verified Badge</span>
-            <span>2023</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Deloitte Cert -->
-      <div class="cert-card">
-        <i class="fa-solid fa-building-shield cert-badge-icon"></i>
-        <div class="cert-info">
-          <h3 class="cert-title">Deloitte Australia Cybersecurity Engineering</h3>
-          <span class="cert-issuer">Deloitte Australia</span>
-          <div class="cert-meta">
-            <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Verified Badge</span>
-            <span>2023</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Contact & Secure Communication Section -->
-  <section id="contact">
-    <div class="section-header">
-      <span class="section-tag">Secure Communication</span>
-      <h2 class="section-title">Contact</h2>
-    </div>
-
-    <div class="contact-grid">
-      <!-- Contact Info left side -->
-      <div class="contact-info-side">
-        <div class="contact-info-panel">
           
-          <div class="contact-method">
-            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
-            <div class="contact-details">
-              <h4>Email Payload</h4>
-              <a href="mailto:adarshmb9611@gmail.com">adarshmb9611@gmail.com</a>
-            </div>
+          <div class="hero-actions">
+            <a href="assets/resume.pdf" download="Adarsh_MB_Resume.pdf" class="btn-modern btn-primary">
+              <i class="fa-solid fa-file-arrow-down"></i> DOWNLOAD RESUME
+            </a>
+            <a href="https://github.com/adarsh96-cyber" target="_blank" class="btn-modern">
+              <i class="fa-brands fa-github"></i> GITHUB NODE
+            </a>
+            <a href="https://www.linkedin.com/in/adarsh-mb-0b60b3307/" target="_blank" class="btn-modern">
+              <i class="fa-brands fa-linkedin"></i> LINKEDIN
+            </a>
           </div>
-
-          <div class="contact-method">
-            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
-            <div class="contact-details">
-              <h4>Secure Repo Node</h4>
-              <a href="https://github.com/adarsh96-cyber" target="_blank">github.com/adarsh96-cyber</a>
-            </div>
-          </div>
-
-          <div class="contact-method">
-            <div class="contact-icon"><i class="fa-brands fa-linkedin"></i></div>
-            <div class="contact-details">
-              <h4>Professional Channel</h4>
-              <a href="https://www.linkedin.com/in/adarsh-mb-0b60b3307/" target="_blank">linkedin.com/in/adarsh-mb-0b60b3307/</a>
-            </div>
-          </div>
-
         </div>
 
-        <!-- Secure badge widget -->
-        <div class="contact-secure-badge">
-          <i class="fa-solid fa-circle-nodes secure-badge-icon"></i>
-          <div class="secure-badge-text">
-            <h5>Endpoint Handshake Secured</h5>
-            <p>SSL Cryptographic Transit Enforced</p>
+        <!-- Right Panel Workstation: Scope Scanner + Telemetry stream -->
+        <div class="soc-workstation">
+          <div class="workstation-top">
+            
+            <!-- Radar Scanner Widget -->
+            <div class="hud-card radar-card">
+              <div class="card-label">// RADAR CONSOLE SCANNER // MODE: ACTIVE</div>
+              <canvas id="radar-canvas"></canvas>
+              <div class="radar-telemetry">
+                <span class="sweep-status"><i class="fa-solid fa-crosshairs fa-spin"></i> SCANNING RANGE...</span>
+                <span class="sweep-hz">SYS_FREQ: 15.4 Hz</span>
+              </div>
+            </div>
+
+            <!-- Telemetry Logs Term -->
+            <div class="hud-card telemetry-card">
+              <div class="card-label">// SECURITY LOG STREAM // NODE_01</div>
+              <div class="telemetry-stream" id="telemetry-log">
+                <!-- Javascript stream -->
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Real-Time Metrics Dashboard -->
+          <div class="metrics-grid">
+            <div class="hud-card metric-widget text-green">
+              <div class="metric-icon"><i class="fa-solid fa-shield-virus"></i></div>
+              <div class="metric-value">100%</div>
+              <div class="metric-label">System Integrity</div>
+            </div>
+            <div class="hud-card metric-widget text-red">
+              <div class="metric-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+              <div class="metric-value" id="count-threats">0</div>
+              <div class="metric-label">Threat Events</div>
+            </div>
+            <div class="hud-card metric-widget text-cyan">
+              <div class="metric-icon"><i class="fa-solid fa-cube"></i></div>
+              <div class="metric-value" id="count-projects">0</div>
+              <div class="metric-label">Ops Completed</div>
+            </div>
+            <div class="hud-card metric-widget text-purple">
+              <div class="metric-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="metric-value" id="count-certs">0</div>
+              <div class="metric-label">Certs Earned</div>
+            </div>
+            <div class="hud-card metric-widget text-blue">
+              <div class="metric-icon"><i class="fa-solid fa-code-fork"></i></div>
+              <div class="metric-value" id="count-repos">0</div>
+              <div class="metric-label">Repos Managed</div>
+            </div>
+            <div class="hud-card metric-widget text-green">
+              <div class="metric-icon"><i class="fa-solid fa-code"></i></div>
+              <div class="metric-value" id="count-tech">0</div>
+              <div class="metric-label">Tech Mastered</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="section-header">
+        <span class="section-tag">Profile Datastore</span>
+        <h2 class="section-title">Professional Profile</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I build intelligent systems at the intersection of Artificial Intelligence, Cybersecurity, and Embedded Technologies. My work focuses on secure software engineering, computer vision, threat intelligence, and IoT security, transforming research concepts into real-world defensive solutions.
+          </p>
+          <p>
+            Passionate about researching modern penetration vectors, wireless security protocols, and machine learning models in threat intelligence detection. I work to secure physical systems at the intersection of embedded hardware (like ESP32/Raspberry Pi) and digital networks.
+          </p>
+        </div>
+
+        <div class="hud-card about-spec-card">
+          <div class="card-label">// SECURITY focus_areas</div>
+          <div class="spec-title">Primary Operation Channels</div>
+          <div class="spec-list">
+            <div class="spec-item">
+              <i class="fa-solid fa-code-branch"></i>
+              <span>Secure Software Development</span>
+            </div>
+            <div class="spec-item">
+              <i class="fa-solid fa-network-wired"></i>
+              <span>Network Reconnaissance & VAPT</span>
+            </div>
+            <div class="spec-item">
+              <i class="fa-solid fa-microchip"></i>
+              <span>IoT Hardware Node Defense</span>
+            </div>
+            <div class="spec-item">
+              <i class="fa-solid fa-user-shield"></i>
+              <span>OWASP Controls & API Hardening</span>
+            </div>
           </div>
         </div>
       </div>
-  </section>
+    </section>
 
-  <!-- HUD Footer Center -->
+    <!-- Mission Control Section (Upgraded) -->
+    <section id="mission-control">
+      <div class="section-header">
+        <span class="section-tag">Target Strategic Plan</span>
+        <h2 class="section-title">Mission Control</h2>
+      </div>
+      <div class="hud-card mission-grid">
+        
+        <div class="mission-status-panel">
+          <div class="mission-status-header">
+            <i class="fa-solid fa-crosshairs text-red"></i> CURRENT SECTOR FOCUS
+          </div>
+          <div class="mission-status-body">
+            <div class="mission-item">
+              <span class="mission-label">CURRENT FOCUS:</span>
+              <span class="mission-value focus-glow">AI Security Research</span>
+            </div>
+            <div class="mission-item">
+              <span class="mission-label">CURRENT PROJECT:</span>
+              <span class="mission-value text-cyan">TouchFlow</span>
+            </div>
+            <div class="mission-item">
+              <span class="mission-label">TARGET DEPLOYMENT ROLE:</span>
+              <span class="mission-value text-green">Cybersecurity Analyst // Security Engineer // AI Security Engineer</span>
+            </div>
+            <div class="mission-item">
+              <span class="mission-label">INTERNSHIP STATUS:</span>
+              <span class="mission-value status-seeking"><i class="fa-solid fa-spinner fa-spin"></i> Actively Seeking Internships</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mission-path-panel">
+          <div class="mission-status-header">
+            <i class="fa-solid fa-map-location-dot text-cyan"></i> SECTOR TRAINING PATHWAY
+          </div>
+          <div class="learning-timeline">
+            <div class="timeline-step active-step">
+              <div class="step-marker"></div>
+              <div class="step-details">
+                <div class="step-title">Cloud Security</div>
+                <p class="step-desc">Configuring IAM policies, auditing AWS/Azure logs, securing VPC architectures.</p>
+              </div>
+            </div>
+            <div class="timeline-step active-step">
+              <div class="step-marker"></div>
+              <div class="step-details">
+                <div class="step-title">Threat Hunting</div>
+                <p class="step-desc">Active threat hunts, endpoint logs checking, formulating containment rules.</p>
+              </div>
+            </div>
+            <div class="timeline-step active-step">
+              <div class="step-marker"></div>
+              <div class="step-details">
+                <div class="step-title">SOC Operations</div>
+                <p class="step-desc">Analyzing network traffic patterns, correlating events in SIEM engines, managing logs flow.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Career Timeline Section (New!) -->
+    <section id="timeline">
+      <div class="section-header">
+        <span class="section-tag">Operation Pathway Logs</span>
+        <h2 class="section-title">Career Timeline</h2>
+      </div>
+
+      <div class="timeline-container">
+        
+        <!-- Year 2023 -->
+        <div class="timeline-item">
+          <div class="timeline-badge text-cyan">2023</div>
+          <div class="hud-card timeline-card">
+            <div class="card-label">// INITIALIZATION</div>
+            <h4 class="timeline-card-title">Started Computer Science Engineering</h4>
+            <p class="timeline-card-desc">Began Bachelor of Engineering program at Maharaja Institute of Technology Mysore, specializing in Internet of Things (IoT) and Cybersecurity.</p>
+          </div>
+        </div>
+
+        <!-- Year 2024 -->
+        <div class="timeline-item">
+          <div class="timeline-badge text-purple">2024</div>
+          <div class="hud-card timeline-card">
+            <div class="card-label">// CREDENTIAL_01</div>
+            <h4 class="timeline-card-title">Oracle Generative AI Certified Professional</h4>
+            <p class="timeline-card-desc">Completed professional certification validating capabilities in deploying and securing Large Language Models and generative models in network pipelines.</p>
+          </div>
+        </div>
+
+        <!-- Year 2025 -->
+        <div class="timeline-item">
+          <div class="timeline-badge text-cyan">2025</div>
+          <div class="hud-card timeline-card">
+            <div class="card-label">// PRIMARY_OP</div>
+            <h4 class="timeline-card-title">TouchFlow Development</h4>
+            <p class="timeline-card-desc">Designed and deployed TouchFlow touchless human-device system, mapping computer vision pipeline to hardware automation over serial buses.</p>
+          </div>
+        </div>
+
+        <!-- Year 2025 (Second node) -->
+        <div class="timeline-item">
+          <div class="timeline-badge text-purple">2025</div>
+          <div class="hud-card timeline-card">
+            <div class="card-label">// CREDENTIAL_02</div>
+            <h4 class="timeline-card-title">Deloitte Cybersecurity Engineering</h4>
+            <p class="timeline-card-desc">Completed professional cybersecurity program detailing active defense systems, enterprise architecture audits, and secure coding practices.</p>
+          </div>
+        </div>
+
+        <!-- Year 2026 -->
+        <div class="timeline-item">
+          <div class="timeline-badge text-green">2026</div>
+          <div class="hud-card timeline-card">
+            <div class="card-label">// CREDENTIAL_03</div>
+            <h4 class="timeline-card-title">Google Cybersecurity Professional</h4>
+            <p class="timeline-card-desc">Achieved comprehensive cybersecurity credential, covering network packet forensics via Wireshark, active penetration test frameworks, and Linux administration controls.</p>
+          </div>
+        </div>
+
+        <!-- Future -->
+        <div class="timeline-item">
+          <div class="timeline-badge text-red">Future</div>
+          <div class="hud-card timeline-card target-card">
+            <div class="card-label">// GOAL OBJECTIVE</div>
+            <h4 class="timeline-card-title">Security Engineer / AI Security Researcher</h4>
+            <p class="timeline-card-desc">Targeting security engineering roles, focusing on hardening cloud microservices and protecting ML systems from input adversarial injection threats.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Achievements Section (New!) -->
+    <section id="achievements">
+      <div class="section-header">
+        <span class="section-tag">Audit Clearance Badges</span>
+        <h2 class="section-title">Verified Achievements</h2>
+      </div>
+
+      <div class="achievements-grid">
+        
+        <!-- Card 1 -->
+        <div class="hud-card achievement-card text-cyan">
+          <div class="badge-ring">
+            <i class="fa-solid fa-diagram-project"></i>
+          </div>
+          <h4 class="achievement-title">Projects Completed</h4>
+          <span class="achievement-metric">6 Operations</span>
+          <p class="achievement-desc">Production-grade systems securing credentials and processing camera landmark tracking pipelines.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="hud-card achievement-card text-blue">
+          <div class="badge-ring">
+            <i class="fa-brands fa-github"></i>
+          </div>
+          <h4 class="achievement-title">GitHub Repositories</h4>
+          <span class="achievement-metric">16 Active Nodes</span>
+          <p class="achievement-desc">Open-source threat scanners, encryption frameworks, and embedded C++ controller drivers.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="hud-card achievement-card text-purple">
+          <div class="badge-ring">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <h4 class="achievement-title">Certifications Earned</h4>
+          <span class="achievement-metric">5 Credentials</span>
+          <p class="achievement-desc">Industry-validated expertise across AI models, security operations, and hardware network defense.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="hud-card achievement-card text-red">
+          <div class="badge-ring">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+          <h4 class="achievement-title">Hackathons Participated</h4>
+          <span class="achievement-metric">2 Secured Nodes</span>
+          <p class="achievement-desc">Competing under timing pressures to build rapid functional prototypes and defense applications.</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="hud-card achievement-card text-green">
+          <div class="badge-ring">
+            <i class="fa-solid fa-sliders"></i>
+          </div>
+          <h4 class="achievement-title">Technologies Learned</h4>
+          <span class="achievement-metric">12 Mastered Toolsets</span>
+          <p class="achievement-desc">Proficient spanning scripting engines, hardware firmwares, network scanners, and cloud configurations.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Skills Section (Capability Matrix) -->
+    <section id="skills">
+      <div class="section-header">
+        <span class="section-tag">Tested Threat Defense Matrix</span>
+        <h2 class="section-title">Workstation Capability Matrix</h2>
+      </div>
+
+      <div class="skills-grid-new">
+        
+        <!-- Skill 1 -->
+        <div class="hud-card skill-hud-card">
+          <div class="card-label">SYS_REF: AI_01</div>
+          <div class="skill-hud-header">Artificial Intelligence</div>
+          <div class="hud-gauge-container">
+            <svg class="hud-gauge-svg">
+              <circle class="hud-gauge-bg" cx="40" cy="40" r="32"></circle>
+              <circle class="hud-gauge-fill text-cyan" cx="40" cy="40" r="32" data-percent="85"></circle>
+            </svg>
+            <div class="hud-gauge-text">85%</div>
+          </div>
+          <div class="skill-hud-footer">SYSTEM LEVEL: ADVANCED</div>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="hud-card skill-hud-card">
+          <div class="card-label">SYS_REF: ML_02</div>
+          <div class="skill-hud-header">Machine Learning</div>
+          <div class="hud-gauge-container">
+            <svg class="hud-gauge-svg">
+              <circle class="hud-gauge-bg" cx="40" cy="40" r="32"></circle>
+              <circle class="hud-gauge-fill text-purple" cx="40" cy="40" r="32" data-percent="80"></circle>
+            </svg>
+            <div class="hud-gauge-text">80%</div>
+          </div>
+          <div class="skill-hud-footer">SYSTEM LEVEL: OPERATIONAL</div>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="hud-card skill-hud-card">
+          <div class="card-label">SYS_REF: SEC_03</div>
+          <div class="skill-hud-header">Cybersecurity</div>
+          <div class="hud-gauge-container">
+            <svg class="hud-gauge-svg">
+              <circle class="hud-gauge-bg" cx="40" cy="40" r="32"></circle>
+              <circle class="hud-gauge-fill text-red" cx="40" cy="40" r="32" data-percent="90"></circle>
+            </svg>
+            <div class="hud-gauge-text">90%</div>
+          </div>
+          <div class="skill-hud-footer">SYSTEM LEVEL: CRITICAL</div>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="hud-card skill-hud-card">
+          <div class="card-label">SYS_REF: ETH_04</div>
+          <div class="skill-hud-header">Ethical Hacking</div>
+          <div class="hud-gauge-container">
+            <svg class="hud-gauge-svg">
+              <circle class="hud-gauge-bg" cx="40" cy="40" r="32"></circle>
+              <circle class="hud-gauge-fill text-red" cx="40" cy="40" r="32" data-percent="88"></circle>
+            </svg>
+            <div class="hud-gauge-text">88%</div>
+          </div>
+          <div class="skill-hud-footer">SYSTEM LEVEL: ASSESSED</div>
+        </div>
+
+        <!-- Skill 5 -->
+        <div class="hud-card skill-hud-card">
+          <div class="card-label">SYS_REF: NET_05</div>
+          <div class="skill-hud-header">Network Security</div>
+          <div class="hud-gauge-container">
+            <svg class="hud-gauge-svg">
+              <circle class="hud-gauge-bg" cx="40" cy="40" r="32"></circle>
+              <circle class="hud-gauge-fill text-cyan" cx="40" cy="40" r="32" data-percent="85"></circle>
+            </svg>
+            <div class="hud-gauge-text">85%</div>
+          </div>
+          <div class="skill-hud-footer">SYSTEM LEVEL: ADVANCED</div>
+        </div>
+
+        <!-- Skill 6 -->
+        <div class="hud-card skill-hud-card">
+          <div class="card-label">SYS_REF: VPT_06</div>
+          <div class="skill-hud-header">VAPT</div>
+          <div class="hud-gauge-container">
+            <svg class="hud-gauge-svg">
+              <circle class="hud-gauge-bg" cx="40" cy="40" r="32"></circle>
+              <circle class="hud-gauge-fill text-purple" cx="40" cy="40" r="32" data-percent="82"></circle>
+            </svg>
+            <div class="hud-gauge-text">82%</div>
+          </div>
+          <div class="skill-hud-footer">SYSTEM LEVEL: SECURED</div>
+        </div>
+
+        <!-- Skill 7 -->
+        <div class="hud-card skill-hud-card">
+          <div class="card-label">SYS_REF: PY_07</div>
+          <div class="skill-hud-header">Python</div>
+          <div class="hud-gauge-container">
+            <svg class="hud-gauge-svg">
+              <circle class="hud-gauge-bg" cx="40" cy="40" r="32"></circle>
+              <circle class="hud-gauge-fill text-green" cx="40" cy="40" r="32" data-percent="90"></circle>
+            </svg>
+            <div class="hud-gauge-text">90%</div>
+          </div>
+          <div class="skill-hud-footer">SYSTEM LEVEL: CORE</div>
+        </div>
+
+        <!-- Skill 8 -->
+        <div class="hud-card skill-hud-card">
+          <div class="card-label">SYS_REF: IOT_08</div>
+          <div class="skill-hud-header">IoT Systems</div>
+          <div class="hud-gauge-container">
+            <svg class="hud-gauge-svg">
+              <circle class="hud-gauge-bg" cx="40" cy="40" r="32"></circle>
+              <circle class="hud-gauge-fill text-green" cx="40" cy="40" r="32" data-percent="88"></circle>
+            </svg>
+            <div class="hud-gauge-text">88%</div>
+          </div>
+          <div class="skill-hud-footer">SYSTEM LEVEL: INTEGRATED</div>
+        </div>
+
+        <!-- Skill 9 -->
+        <div class="hud-card skill-hud-card">
+          <div class="card-label">SYS_REF: HW_09</div>
+          <div class="skill-hud-header">ESP32</div>
+          <div class="hud-gauge-container">
+            <svg class="hud-gauge-svg">
+              <circle class="hud-gauge-bg" cx="40" cy="40" r="32"></circle>
+              <circle class="hud-gauge-fill text-cyan" cx="40" cy="40" r="32" data-percent="85"></circle>
+            </svg>
+            <div class="hud-gauge-text">85%</div>
+          </div>
+          <div class="skill-hud-footer">SYSTEM LEVEL: FIRMWARE</div>
+        </div>
+
+        <!-- Skill 10 -->
+        <div class="hud-card skill-hud-card">
+          <div class="card-label">SYS_REF: HW_10</div>
+          <div class="skill-hud-header">Raspberry Pi Pico</div>
+          <div class="hud-gauge-container">
+            <svg class="hud-gauge-svg">
+              <circle class="hud-gauge-bg" cx="40" cy="40" r="32"></circle>
+              <circle class="hud-gauge-fill text-cyan" cx="40" cy="40" r="32" data-percent="85"></circle>
+            </svg>
+            <div class="hud-gauge-text">85%</div>
+          </div>
+          <div class="skill-hud-footer">SYSTEM LEVEL: FIRMWARE</div>
+        </div>
+
+        <!-- Skill 11 -->
+        <div class="hud-card skill-hud-card">
+          <div class="card-label">SYS_REF: CLD_11</div>
+          <div class="skill-hud-header">Cloud Security</div>
+          <div class="hud-gauge-container">
+            <svg class="hud-gauge-svg">
+              <circle class="hud-gauge-bg" cx="40" cy="40" r="32"></circle>
+              <circle class="hud-gauge-fill text-purple" cx="40" cy="40" r="32" data-percent="80"></circle>
+            </svg>
+            <div class="hud-gauge-text">80%</div>
+          </div>
+          <div class="skill-hud-footer">SYSTEM LEVEL: SECURED</div>
+        </div>
+
+        <!-- Skill 12 -->
+        <div class="hud-card skill-hud-card">
+          <div class="card-label">SYS_REF: ADM_12</div>
+          <div class="skill-hud-header">Linux Admin</div>
+          <div class="hud-gauge-container">
+            <svg class="hud-gauge-svg">
+              <circle class="hud-gauge-bg" cx="40" cy="40" r="32"></circle>
+              <circle class="hud-gauge-fill text-green" cx="40" cy="40" r="32" data-percent="85"></circle>
+            </svg>
+            <div class="hud-gauge-text">85%</div>
+          </div>
+          <div class="skill-hud-footer">SYSTEM LEVEL: ROOT</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="section-header">
+        <span class="section-tag">Operation Command Node</span>
+        <h2 class="section-title">Security Operations & Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        
+        <!-- Featured Operation: TouchFlow (Redesigned with SVG workflow & Mockup) -->
+        <div class="hud-card project-card featured-project">
+          <div class="card-label">// FEATURED OPERATION: TOUCHFLOW // INTERFACES: ACTIVE</div>
+          <div class="featured-badge"><i class="fa-solid fa-circle-nodes"></i> PRIMARY WORKSTATION UPGRADE</div>
+          
+          <div class="featured-grid">
+            <div class="featured-details-panel">
+              <h3 class="project-title">🤖 Operation: TouchFlow</h3>
+              <p class="project-desc">
+                AI-powered touchless human-device interaction system using computer vision and machine learning. Captures hand landmarks using MediaPipe, classifies gestures with KNN, and controls connected hardware in real time through serial communication.
+              </p>
+              
+              <!-- Gesture Feed Screenshot mockup -->
+              <div class="touchflow-mockup-wrapper">
+                <img src="assets/touchflow_mockup.png" alt="TouchFlow interface mockup tracking hand points on camera feed" class="touchflow-mockup-img">
+                <div class="mockup-overlay-hud">
+                  <span>CAMERA_INPUT: LIVE</span>
+                  <span class="text-green">RESOLVED // KNN_STATE: ACTIVE</span>
+                </div>
+              </div>
+
+              <div class="project-tags">
+                <span class="project-tag">Python</span>
+                <span class="project-tag">OpenCV</span>
+                <span class="project-tag">MediaPipe</span>
+                <span class="project-tag">KNN</span>
+                <span class="project-tag">Raspberry Pi Pico</span>
+                <span class="project-tag">Serial Comm</span>
+              </div>
+              <div class="project-actions" style="margin-top: 1.5rem;">
+                <a href="https://github.com/adarsh96-cyber/TouchFlow" target="_blank" class="btn-modern btn-primary">
+                  <i class="fa-brands fa-github"></i> ACCESS SOURCE NODE (GITHUB)
+                </a>
+              </div>
+            </div>
+
+            <!-- Architecture Diagram SVG & Telemetry panel -->
+            <div class="featured-right-panel">
+              
+              <!-- Telemetry -->
+              <div class="featured-telemetry-panel">
+                <div class="telemetry-metric-row"><span class="m-lbl">STATUS:</span> <span class="m-val text-green">ACTIVE</span></div>
+                <div class="telemetry-metric-row"><span class="m-lbl">MODEL:</span> <span class="m-val text-cyan">KNN (Gesture Classifier)</span></div>
+                <div class="telemetry-metric-row"><span class="m-lbl">FRAMEWORK:</span> <span class="m-val text-purple">OpenCV + MediaPipe</span></div>
+                <div class="telemetry-metric-row"><span class="m-lbl">LATENCY:</span> <span class="m-val text-green">REAL TIME (&lt; 12.5 ms)</span></div>
+                <div class="telemetry-metric-row"><span class="m-lbl">PLATFORM:</span> <span class="m-val">Raspberry Pi Pico</span></div>
+              </div>
+
+              <!-- Animated workflow diagram -->
+              <div class="architecture-diagram-card">
+                <div class="diag-title">// PIPELINE SIGNAL ROUTING</div>
+                <div class="pipeline-svg-container">
+                  <svg viewBox="0 0 320 220" class="pipeline-svg">
+                    <defs>
+                      <pattern id="dot-grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <circle cx="2" cy="2" r="0.7" fill="rgba(0, 240, 255, 0.1)"/>
+                      </pattern>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#dot-grid)"/>
+                    
+                    <!-- Connection Arcs -->
+                    <path d="M 60 30 L 60 60" fill="none" stroke="rgba(0, 240, 255, 0.15)" stroke-width="1.5"/>
+                    <path d="M 60 85 L 60 115" fill="none" stroke="rgba(0, 240, 255, 0.15)" stroke-width="1.5"/>
+                    <path d="M 60 140 L 60 170" fill="none" stroke="rgba(0, 240, 255, 0.15)" stroke-width="1.5"/>
+                    <path d="M 110 185 L 210 185" fill="none" stroke="rgba(0, 240, 255, 0.15)" stroke-width="1.5"/>
+                    <path d="M 260 170 L 260 140" fill="none" stroke="rgba(0, 240, 255, 0.15)" stroke-width="1.5"/>
+                    <path d="M 260 115 L 260 85" fill="none" stroke="rgba(0, 240, 255, 0.15)" stroke-width="1.5"/>
+
+                    <!-- Flow Spark dot -->
+                    <circle r="2" fill="var(--neon-green)">
+                      <animateMotion dur="4.5s" repeatCount="indefinite" path="M 60 30 L 60 60 M 60 85 L 60 115 M 60 140 L 60 170 M 110 185 L 210 185 M 260 170 L 260 140 M 260 115 L 260 85" />
+                    </circle>
+
+                    <!-- Nodes -->
+                    <!-- Camera -->
+                    <g transform="translate(15, 10)">
+                      <rect width="90" height="20" rx="3" fill="rgba(2, 6, 23, 0.85)" stroke="var(--neon-blue)" stroke-width="0.8"/>
+                      <text x="45" y="12" fill="var(--text-bright)" font-size="6.5" font-family="var(--font-mono)" text-anchor="middle">Camera</text>
+                    </g>
+                    <!-- MediaPipe -->
+                    <g transform="translate(15, 65)">
+                      <rect width="90" height="20" rx="3" fill="rgba(2, 6, 23, 0.85)" stroke="var(--neon-blue)" stroke-width="0.8"/>
+                      <text x="45" y="12" fill="var(--text-bright)" font-size="6.5" font-family="var(--font-mono)" text-anchor="middle">MediaPipe</text>
+                    </g>
+                    <!-- Landmark -->
+                    <g transform="translate(15, 120)">
+                      <rect width="90" height="20" rx="3" fill="rgba(2, 6, 23, 0.85)" stroke="var(--neon-blue)" stroke-width="0.8"/>
+                      <text x="45" y="12" fill="var(--text-bright)" font-size="6.5" font-family="var(--font-mono)" text-anchor="middle">Hand Landmarks</text>
+                    </g>
+                    <!-- KNN -->
+                    <g transform="translate(15, 175)">
+                      <rect width="90" height="20" rx="3" fill="rgba(2, 6, 23, 0.85)" stroke="var(--neon-purple)" stroke-width="0.8"/>
+                      <text x="45" y="12" fill="var(--text-bright)" font-size="6.5" font-family="var(--font-mono)" text-anchor="middle">KNN Classification</text>
+                    </g>
+                    <!-- Serial -->
+                    <g transform="translate(215, 175)">
+                      <rect width="90" height="20" rx="3" fill="rgba(2, 6, 23, 0.85)" stroke="var(--neon-blue)" stroke-width="0.8"/>
+                      <text x="45" y="12" fill="var(--text-bright)" font-size="6.5" font-family="var(--font-mono)" text-anchor="middle">Serial Comm</text>
+                    </g>
+                    <!-- Pico -->
+                    <g transform="translate(215, 120)">
+                      <rect width="90" height="20" rx="3" fill="rgba(2, 6, 23, 0.85)" stroke="var(--neon-green)" stroke-width="0.8"/>
+                      <text x="45" y="12" fill="var(--neon-green)" font-size="6.5" font-family="var(--font-mono)" text-anchor="middle">Raspberry Pi Pico</text>
+                    </g>
+                    <!-- Control -->
+                    <g transform="translate(215, 65)">
+                      <rect width="90" height="20" rx="3" fill="rgba(2, 6, 23, 0.85)" stroke="var(--neon-green)" stroke-width="0.8"/>
+                      <text x="45" y="12" fill="var(--text-bright)" font-size="6.5" font-family="var(--font-mono)" text-anchor="middle">Device Control</text>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Subgrid for other operations -->
+        <div class="projects-subgrid">
+          
+          <!-- OTP Shield -->
+          <div class="hud-card project-card">
+            <div class="card-label">// SECURE AUTH GATEWAY</div>
+            <div class="project-header">
+              <h3 class="project-title">🔐 Operation: OTP Shield</h3>
+              <span class="project-status-chip complete-status">SECURE</span>
+            </div>
+            <p class="project-desc">
+              Abuse-resistant OTP Authentication System featuring secure OTP generation, SHA-256 hashing, brute-force protection, rate limiting, and secure verification workflows.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Flask</span>
+              <span class="project-tag">SQLite</span>
+              <span class="project-tag">SHA-256</span>
+              <span class="project-tag">Rate Limiting</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/adarsh96-cyber" target="_blank" class="btn-modern">
+                <i class="fa-brands fa-github"></i> REPO NODE
+              </a>
+            </div>
+          </div>
+
+          <!-- Network Recon -->
+          <div class="hud-card project-card">
+            <div class="card-label">// RECONNAISSANCE SCANNER</div>
+            <div class="project-header">
+              <h3 class="project-title">📡 Operation: Network Recon</h3>
+              <span class="project-status-chip active-status">OPERATIONAL</span>
+            </div>
+            <p class="project-desc">
+              Automated host discovery, port scanner, and VAPT mapping suite. Automates active network mapping via scapy/nmap engines and matches services against CVE vulnerability dictionaries.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Scapy</span>
+              <span class="project-tag">Nmap API</span>
+              <span class="project-tag">Vulnerability Audit</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/adarsh96-cyber" target="_blank" class="btn-modern">
+                <i class="fa-brands fa-github"></i> REPO NODE
+              </a>
+            </div>
+          </div>
+
+          <!-- Data Shield -->
+          <div class="hud-card project-card">
+            <div class="card-label">// PRIVACY AUDITING NODE</div>
+            <div class="project-header">
+              <h3 class="project-title">⚡ Operation: Data Shield</h3>
+              <span class="project-status-chip active-status">ACTIVE</span>
+            </div>
+            <p class="project-desc">
+              AI-powered Sensitive Data Leakage Detection Framework designed to identify privacy risks, detect exposed sensitive information (PII, credentials, api keys) and audit leaks in transit.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">AI Security</span>
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Threat Detection</span>
+              <span class="project-tag">Regex Classifier</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/adarsh96-cyber" target="_blank" class="btn-modern">
+                <i class="fa-brands fa-github"></i> REPO NODE
+              </a>
+            </div>
+          </div>
+
+          <!-- Bio-Attend -->
+          <div class="hud-card project-card">
+            <div class="card-label">// BIOMETRIC AUTH GATE</div>
+            <div class="project-header">
+              <h3 class="project-title">🛡 Operation: Bio-Attend</h3>
+              <span class="project-status-chip complete-status">DEPLOYED</span>
+            </div>
+            <p class="project-desc">
+              Secure Android attendance mapping and cryptographic identity verification platform utilizing cloud storage, face scan telemetry, and device-bound auth tokens.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Android</span>
+              <span class="project-tag">Kotlin</span>
+              <span class="project-tag">Firebase Core</span>
+              <span class="project-tag">Crypto Auth</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/adarsh96-cyber" target="_blank" class="btn-modern">
+                <i class="fa-brands fa-github"></i> REPO NODE
+              </a>
+            </div>
+          </div>
+
+          <!-- Smart Dining -->
+          <div class="hud-card project-card">
+            <div class="card-label">// EMBEDDED AUTOMATION UNIT</div>
+            <div class="project-header">
+              <h3 class="project-title">🍽 Operation: Smart Dining</h3>
+              <span class="project-status-chip complete-status">STANDBY</span>
+            </div>
+            <p class="project-desc">
+              ESP32-based Smart Restaurant ordering matrix. Incorporates customized web server gateways hosting real-time menu routing and wireless mesh dining alerts.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">ESP32</span>
+              <span class="project-tag">IoT Hardware</span>
+              <span class="project-tag">Web Sockets</span>
+              <span class="project-tag">C++ Firmware</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/adarsh96-cyber" target="_blank" class="btn-modern">
+                <i class="fa-brands fa-github"></i> REPO NODE
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+      <div class="section-header">
+        <span class="section-tag">Academic Datastores</span>
+        <h2 class="section-title">Education Records</h2>
+      </div>
+
+      <div class="education-grid">
+        
+        <!-- MIT Mysore -->
+        <div class="hud-card education-content">
+          <div class="card-label">// BACHELOR DATASTORE</div>
+          <div>
+            <div class="education-header-row">
+              <h3 class="education-degree">Bachelor of Engineering in Computer Science Engineering (IoT & Cybersecurity)</h3>
+              <span class="education-period">2023 - 2027</span>
+            </div>
+            <div class="education-school">Maharaja Institute of Technology Mysore</div>
+          </div>
+          <span class="education-grade"><i class="fa-solid fa-graduation-cap"></i> Cumulative GPA: 7.5</span>
+        </div>
+
+        <!-- Pre-university -->
+        <div class="hud-card education-content">
+          <div class="card-label">// COMPOSITE PU DATASTORE</div>
+          <div>
+            <div class="education-header-row">
+              <h3 class="education-degree">Pre-university Education</h3>
+              <span class="education-period">2021 - 2023</span>
+            </div>
+            <div class="education-school">Sadvidya Composite PU College</div>
+          </div>
+          <span class="education-grade"><i class="fa-solid fa-award"></i> Board Score: 86%</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+      <div class="section-header">
+        <span class="section-tag">VERIFIED CRITICAL CREDENTIALS</span>
+        <h2 class="section-title">Professional Credentials</h2>
+      </div>
+
+      <div class="certs-grid-new">
+        
+        <!-- Cert 1: Oracle -->
+        <div class="hud-card cert-badge-card cert-oracle">
+          <div class="badge-glow-effect"></div>
+          <div class="cert-badge-header">
+            <div class="cert-badge-icon"><i class="fa-solid fa-brain"></i></div>
+            <span class="cert-badge-id">ID: ORA-GEN-AI</span>
+          </div>
+          <div class="cert-badge-body">
+            <h4 class="badge-title">Oracle Generative AI Certified Professional</h4>
+            <p class="badge-issuer">Oracle University</p>
+            <p class="badge-date">Issued: 2024</p>
+          </div>
+        </div>
+
+        <!-- Cert 2: Google -->
+        <div class="hud-card cert-badge-card cert-google">
+          <div class="badge-glow-effect"></div>
+          <div class="cert-badge-header">
+            <div class="cert-badge-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <span class="cert-badge-id">ID: GOOG-CYBER</span>
+          </div>
+          <div class="cert-badge-body">
+            <h4 class="badge-title">Google Cybersecurity Professional</h4>
+            <p class="badge-issuer">Google Certificates</p>
+            <p class="badge-date">Issued: 2026</p>
+          </div>
+        </div>
+
+        <!-- Cert 3: Deloitte -->
+        <div class="hud-card cert-badge-card cert-deloitte">
+          <div class="badge-glow-effect"></div>
+          <div class="cert-badge-header">
+            <div class="cert-badge-icon"><i class="fa-solid fa-building-shield"></i></div>
+            <span class="cert-badge-id">ID: DLO-CYB-ENG</span>
+          </div>
+          <div class="cert-badge-body">
+            <h4 class="badge-title">Deloitte Cybersecurity Engineering</h4>
+            <p class="badge-issuer">Deloitte APAC</p>
+            <p class="badge-date">Issued: 2025</p>
+          </div>
+        </div>
+
+        <!-- Cert 4: IEEE -->
+        <div class="hud-card cert-badge-card cert-ieee">
+          <div class="badge-glow-effect"></div>
+          <div class="cert-badge-header">
+            <div class="cert-badge-icon"><i class="fa-solid fa-wifi"></i></div>
+            <span class="cert-badge-id">ID: IEEE-WIFI-SEC</span>
+          </div>
+          <div class="cert-badge-body">
+            <h4 class="badge-title">Mobile Devices & Wi-Fi Security Standard</h4>
+            <p class="badge-issuer">IEEE Certification Committee</p>
+            <p class="badge-date">Issued: 2024</p>
+          </div>
+        </div>
+
+        <!-- Cert 5: GenAI Cyber -->
+        <div class="hud-card cert-badge-card cert-genai">
+          <div class="badge-glow-effect"></div>
+          <div class="cert-badge-header">
+            <div class="cert-badge-icon"><i class="fa-solid fa-robot"></i></div>
+            <span class="cert-badge-id">ID: IND-AI-CYB</span>
+          </div>
+          <div class="cert-badge-body">
+            <h4 class="badge-title">GenAI for Cybersecurity Analysts</h4>
+            <p class="badge-issuer">Industry Academy Standard</p>
+            <p class="badge-date">Issued: 2025</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Threat Intelligence Center (WebGL 3D Earth Globe) -->
+    <section id="threat-feed">
+      <div class="section-header">
+        <span class="section-tag">GLOBAL THREAT DETECTOR</span>
+        <h2 class="section-title">Cyber Threat Center</h2>
+      </div>
+
+      <div class="threat-intel-grid">
+        
+        <!-- Live Attack Origins 3D Map Container -->
+        <div class="hud-card attack-map-card">
+          <div class="card-label">// REAL-TIME 3D EVENT INTRUSION GLOBE // WEBGL ENABLED</div>
+          
+          <!-- WebGL Container for 3D Globe -->
+          <div id="globe-3d-wrapper" style="width: 100%; height: 100%; flex-grow: 1; position: relative;">
+            <canvas id="attack-map-canvas"></canvas>
+            <div class="globe-loading-overlay" id="globe-loader">
+              <i class="fa-solid fa-spinner fa-spin"></i> INITIALIZING WebGL 3D MATRIX...
+            </div>
+          </div>
+          
+          <div class="map-legend">
+            <span><i class="fa-solid fa-circle text-red"></i> Threat Vectors</span>
+            <span><i class="fa-solid fa-crosshairs text-green"></i> Mysore Secure Node</span>
+          </div>
+        </div>
+
+        <!-- Incident Feeds and Category Stats -->
+        <div class="hud-card threat-feed-container">
+          <div class="feed-header">
+            <div class="feed-title">
+              <i class="fa-solid fa-circle text-red"></i> LIVE SECURITY INCIDENT FEED
+            </div>
+            <div class="feed-meta" id="feed-meta-ops">
+              SYSTEM STATUS: MONITORING // ALERTS: 0
+            </div>
+          </div>
+          
+          <!-- Live scrolling ticker box -->
+          <div class="feed-ticker-wrapper" id="attack-feed-box">
+            <!-- Feed rows stream in dynamically via script.js -->
+          </div>
+          
+          <!-- Categories Indicators Bar -->
+          <div class="threat-categories-panel">
+            <div class="cat-title">// ACTIVE CATEGORIES RATIOS</div>
+            <div class="cat-grid">
+              <div class="cat-item"><span class="cat-dot text-red"></span> DDoS</div>
+              <div class="cat-item"><span class="cat-dot text-purple"></span> Malware</div>
+              <div class="cat-item"><span class="cat-dot text-orange"></span> Phishing</div>
+              <div class="cat-item"><span class="cat-dot text-yellow"></span> Botnet</div>
+              <div class="cat-item"><span class="cat-dot text-blue"></span> Credential Stuffing</div>
+              <div class="cat-item"><span class="cat-dot text-cyan"></span> Reconnaissance</div>
+            </div>
+          </div>
+
+          <div class="feed-footer-labels">
+            <span>OSINT Threat Stream v4.0</span>
+            <span>Refreshed: Real-Time</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GitHub Intelligence Section -->
+    <section id="github-intel">
+      <div class="section-header">
+        <span class="section-tag">External Repository Metrics</span>
+        <h2 class="section-title">GitHub Intelligence Panel</h2>
+      </div>
+
+      <div class="hud-card github-intel-grid">
+        
+        <div class="github-stats-column">
+          <div class="git-metric-row">
+            <span class="git-metric-num">16</span>
+            <span class="git-metric-label">Repositories Managed</span>
+          </div>
+          
+          <!-- Categories list -->
+          <div class="git-categories-dossier">
+            <div class="dossier-title">// PROJECT CLASSIFICATION</div>
+            <div class="dossier-row"><span>AI & Computer Vision:</span> <span class="text-cyan">40%</span></div>
+            <div class="dossier-row"><span>Secure Auth Gateways:</span> <span class="text-green">30%</span></div>
+            <div class="dossier-row"><span>VAPT Recon Tools:</span> <span class="text-red">30%</span></div>
+          </div>
+
+          <a href="https://github.com/adarsh96-cyber" target="_blank" class="btn-modern btn-primary git-btn">
+            <i class="fa-brands fa-github"></i> ESTABLISH SSH NODE
+          </a>
+        </div>
+        
+        <div class="github-languages-column">
+          <div class="lang-title">// TOP LANGUAGES DISTRIBUTION</div>
+          <div class="lang-bars">
+            <div class="lang-bar-item">
+              <div class="lang-header">
+                <span>Python (Logic & ML)</span>
+                <span>45%</span>
+              </div>
+              <div class="lang-progress-outer"><div class="lang-progress-inner" style="width: 45%; background-color: #3572A5;"></div></div>
+            </div>
+            <div class="lang-bar-item">
+              <div class="lang-header">
+                <span>Kotlin & Android (Mobile Nodes)</span>
+                <span>20%</span>
+              </div>
+              <div class="lang-progress-outer"><div class="lang-progress-inner" style="width: 20%; background-color: #A97BFF;"></div></div>
+            </div>
+            <div class="lang-bar-item">
+              <div class="lang-header">
+                <span>C / C++ (Embedded Firmwares)</span>
+                <span>15%</span>
+              </div>
+              <div class="lang-progress-outer"><div class="lang-progress-inner" style="width: 15%; background-color: #f34b7d;"></div></div>
+            </div>
+            <div class="lang-bar-item">
+              <div class="lang-header">
+                <span>Frontend Architectures (JS/HTML)</span>
+                <span>20%</span>
+              </div>
+              <div class="lang-progress-outer"><div class="lang-progress-inner" style="width: 20%; background-color: #f1e05a;"></div></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="github-activity-column">
+          <div class="activity-title">// REPOSITORY ACTIVITY HEATMAP</div>
+          <div class="github-grid-container" id="github-contrib-grid">
+            <!-- Populated via script.js -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Cyber Command Center Footer (Upgraded Status Bar) -->
   <footer>
+    <div class="footer-status-bar">
+      <div class="status-item"><span class="status-lbl">SYSTEM STATUS:</span> <span class="status-val text-green">OPERATIONAL</span></div>
+      <div class="status-item"><span class="status-lbl">SECURITY LEVEL:</span> <span class="status-val text-red">MAXIMUM</span></div>
+      <div class="status-item"><span class="status-lbl">CURRENT PROJECT:</span> <span class="status-val text-cyan">TOUCHFLOW</span></div>
+      <div class="status-item"><span class="status-lbl">TARGET ROLE:</span> <span class="status-val">SECURITY ENGINEER</span></div>
+      <div class="status-item"><span class="status-lbl">LAST UPDATE:</span> <span class="status-val text-cyan" id="live-timestamp">LIVE</span></div>
+    </div>
+    
     <div class="footer-content">
       <div class="footer-logo">
         ADARSH<span>MB</span>
       </div>
-      <div class="footer-socials">
-        <a href="https://github.com/adarsh96-cyber" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/adarsh-mb-0b60b3307/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-        <a href="mailto:adarshmb9611@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      <div style="font-family: var(--font-mono); font-size: 0.7rem;">
+        SEC-OPS DASHBOARD V5.0 // ENCRYPTION KEY STRENGTH: SHA-512 ACTIVE.
       </div>
-      <div class="footer-meta">
-        SEC-OPS PLATFORM V2.8.5 // ENGINEERED WITH <span class="footer-heart"><i class="fa-solid fa-heart"></i></span> BY ADARSH M B © 2026. ALL METRICS RESOLVED.
+      <div class="footer-socials">
+        <a href="https://github.com/adarsh96-cyber" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/adarsh-mb-0b60b3307/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:adarshmb9611@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
       </div>
     </div>
   </footer>
 
-  <!-- Page Logic Controller Scripts -->
+  <!-- Page Logic Controller Scripts (Three.js and local app scripts) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
